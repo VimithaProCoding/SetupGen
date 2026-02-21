@@ -1,0 +1,5 @@
+customtkinter
+CTkMessagebox
+Pillow
+pywin32
+winshell
